@@ -1,0 +1,515 @@
+{
+  "name": "North Korea",
+  "slug": "north-korea",
+  "iso2": "KP",
+  "accent": "#024FA2",
+  "capital": "Pyongyang",
+  "officialName": "Democratic People's Republic of Korea",
+  "tagline": "Pyongyang Cabinet desks for public health, education and urban services",
+  "population": "About 26 million",
+  "departmentsOnline": 8,
+  "languages": [
+    "Korean"
+  ],
+  "heroVariant": "banner",
+  "valueProps": [
+    "Names Premier Pak Thae-song and the Cabinet, not a generic department grid",
+    "Limits the desks to civilian portfolios such as public health, grain and urban management",
+    "Uses real provinces and cities, from Pyongyang to Chongjin and Haeju"
+  ],
+  "priorityServices": [
+    "public-health",
+    "education",
+    "finance",
+    "commerce",
+    "railways",
+    "urban-management"
+  ],
+  "nationalFocus": "Civilian Cabinet portfolios and people's-committee routing by province and county.",
+  "geo": {
+    "levels": [
+      "Province",
+      "County or district",
+      "Dong or ri"
+    ],
+    "regions": [
+      {
+        "name": "Pyongyang",
+        "districts": [
+          {
+            "name": "Moranbong",
+            "areas": [
+              "Moranbong",
+              "Inhŭng"
+            ]
+          },
+          {
+            "name": "Potonggang",
+            "areas": [
+              "Potonggang",
+              "Pulgun"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "South Pyongan",
+        "districts": [
+          {
+            "name": "Pyongsong",
+            "areas": [
+              "Pyongsong",
+              "Tukjang"
+            ]
+          },
+          {
+            "name": "Sunchon",
+            "areas": [
+              "Sunchon",
+              "Unbong"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "North Hamgyong",
+        "districts": [
+          {
+            "name": "Chongjin",
+            "areas": [
+              "Pohang",
+              "Songpyong"
+            ]
+          },
+          {
+            "name": "Kyongsong",
+            "areas": [
+              "Kyongsong",
+              "Osang"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "South Hwanghae",
+        "districts": [
+          {
+            "name": "Haeju",
+            "areas": [
+              "Haeju",
+              "Changch'on"
+            ]
+          },
+          {
+            "name": "Sinchon",
+            "areas": [
+              "Sinchon",
+              "Pongch'on"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Single-party socialist republic. The Cabinet is the administrative and executive body, chaired by the Premier, under the Workers' Party of Korea and the President of State Affairs.",
+  "executive": "Kim Jong Un is General Secretary of the Workers' Party of Korea and President of State Affairs. Pak Thae-song is Premier of the Cabinet. Checked 2 December 2026.",
+  "repoDescription": "North Korea citizen desk for the Cabinet chaired by Premier Pak Thae-song, covering civilian portfolios such as Public Health, Education, the Grain Administration, and Urban Management.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Cabinet_of_North_Korea",
+    "https://en.wikipedia.org/wiki/Premier_of_North_Korea"
+  ],
+  "ministries": [
+    {
+      "slug": "public-health",
+      "name": "Ministry of Public Health",
+      "icon": "Stethoscope",
+      "description": "Cabinet ministry for clinics, hospitals and the public-health records kept with the people's committees.",
+      "services": [
+        {
+          "name": "Clinic registration",
+          "description": "Register a household at the clinic for the dong or ri."
+        },
+        {
+          "name": "Hospital transfer note",
+          "description": "Ask the clinic for a note before attending a higher hospital."
+        },
+        {
+          "name": "Child-health entry",
+          "description": "Ask the clinic to record a child on the household health card."
+        }
+      ],
+      "commonIssues": [
+        "Registration still shows a previous county",
+        "Note has no clinic seal",
+        "Child missing because the household paper was not updated"
+      ],
+      "documentTips": [
+        "Bring the household papers the people's committee issued.",
+        "The hospital looks for the seal and the date."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Register at the local clinic",
+          "steps": [
+            {
+              "title": "Name the dong or ri",
+              "body": "Pyongyang districts and provincial counties are not the same clinic."
+            },
+            {
+              "title": "Keep the sealed note",
+              "body": "Do not travel on an unsigned slip."
+            },
+            {
+              "title": "Update the household paper",
+              "body": "The clinic copies the names from that paper."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "education",
+      "name": "Ministry of Education",
+      "icon": "GraduationCap",
+      "description": "Cabinet ministry for schools and the education offices of the provinces and major cities.",
+      "services": [
+        {
+          "name": "School-place request",
+          "description": "Ask the education office for a school place in the county or district."
+        },
+        {
+          "name": "School-record extract",
+          "description": "Request the school record a workplace or higher school has asked to see."
+        },
+        {
+          "name": "Teacher-assignment confirmation",
+          "description": "Confirm a teacher's assignment letter before a school accepts the move."
+        }
+      ],
+      "commonIssues": [
+        "School says the ri is outside its area",
+        "Record spelling differs from the household paper",
+        "Letter names a school that has merged"
+      ],
+      "documentTips": [
+        "The household paper and the child's details are required.",
+        "Ask the office to follow the household paper."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Request a school place",
+          "steps": [
+            {
+              "title": "Start at the county office",
+              "body": "A school cannot confirm a place the office has not opened."
+            },
+            {
+              "title": "Match the household paper",
+              "body": "Two spellings cause the file to be returned."
+            },
+            {
+              "title": "Ask the county office",
+              "body": "A photocopy without the office seal is not an assignment."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "finance",
+      "name": "Ministry of Finance",
+      "icon": "Banknote",
+      "description": "Cabinet ministry for state finance, fees and the receipts enterprises and households are asked to show.",
+      "services": [
+        {
+          "name": "Fee-receipt copy",
+          "description": "Ask for a copy of a state fee receipt already paid."
+        },
+        {
+          "name": "Enterprise-account question",
+          "description": "Ask which finance office holds an enterprise account in a province."
+        },
+        {
+          "name": "Price-office enquiry",
+          "description": "Ask the finance side where a state-price question for a shop should be lodged."
+        }
+      ],
+      "commonIssues": [
+        "Copy requested without the month and the office",
+        "Account still filed in the old county",
+        "Question sent with no shop and no county"
+      ],
+      "documentTips": [
+        "Give the payer, the amount and the month.",
+        "Name the enterprise and the county."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Request a fee-receipt copy",
+          "steps": [
+            {
+              "title": "Give the month",
+              "body": "The office will not search an entire year on a name alone."
+            },
+            {
+              "title": "Name the county",
+              "body": "A province name is too broad."
+            },
+            {
+              "title": "Name the shop",
+              "body": "A general complaint is not a file."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "commerce",
+      "name": "Ministry of Commerce",
+      "icon": "Briefcase",
+      "description": "Cabinet ministry for state commerce, shops and the distribution questions that are not the grain office's work.",
+      "services": [
+        {
+          "name": "Shop-supply question",
+          "description": "Ask which commerce office covers a state shop in a county."
+        },
+        {
+          "name": "Distribution-coupon query",
+          "description": "Ask how a distribution entry is corrected when a household member has moved."
+        },
+        {
+          "name": "Market-stall registration",
+          "description": "Ask how a stall at a managed market is registered."
+        }
+      ],
+      "commonIssues": [
+        "Shop known only by a local nickname",
+        "Entry still lists a person who left",
+        "Registration missing the county"
+      ],
+      "documentTips": [
+        "Give the county and the shop's formal name.",
+        "Update the household paper before you ask commerce."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Ask about a state-shop supply",
+          "steps": [
+            {
+              "title": "Use the formal name",
+              "body": "A nickname can match more than one counter."
+            },
+            {
+              "title": "Update the household first",
+              "body": "Commerce copies the household list."
+            },
+            {
+              "title": "Name the market",
+              "body": "A province is not a stall register."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "railways",
+      "name": "Ministry of Railways",
+      "icon": "Train",
+      "description": "Cabinet ministry for the Korean State Railway and the passenger and freight papers that go with it.",
+      "services": [
+        {
+          "name": "Passenger-ticket enquiry",
+          "description": "Ask the station which papers a long-distance journey requires."
+        },
+        {
+          "name": "Freight-consignment question",
+          "description": "Ask how a freight consignment is lodged at a station."
+        },
+        {
+          "name": "Station-closure notice",
+          "description": "Check whether a county station is under a formal closure."
+        }
+      ],
+      "commonIssues": [
+        "Enquiry sent with no origin station",
+        "Consignment missing the sender's county",
+        "Rumour of closure with no station notice"
+      ],
+      "documentTips": [
+        "Name the origin and destination stations.",
+        "Name the sender, the station and the county."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Ask about a long-distance rail journey",
+          "steps": [
+            {
+              "title": "Name both stations",
+              "body": "A province pair is not a ticket."
+            },
+            {
+              "title": "Name the station",
+              "body": "A verbal description is not a consignment."
+            },
+            {
+              "title": "Read the written notice",
+              "body": "A second-hand report is not the closure order."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "urban-management",
+      "name": "Ministry of Urban Management",
+      "icon": "Building2",
+      "description": "Cabinet ministry for urban housing services, local amenities and the city-management offices in provincial centres.",
+      "services": [
+        {
+          "name": "Housing-service repair",
+          "description": "Report a housing-service fault to the urban-management office for the district."
+        },
+        {
+          "name": "Occupancy confirmation",
+          "description": "Ask the office to confirm who is recorded as occupying a dwelling."
+        },
+        {
+          "name": "Amenity complaint",
+          "description": "Report a failed public amenity in a district."
+        }
+      ],
+      "commonIssues": [
+        "Fault report has no dong",
+        "Record still shows a previous household",
+        "Complaint has no location"
+      ],
+      "documentTips": [
+        "Name the dong and the building.",
+        "Bring the people's committee household paper."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Report a housing-service fault",
+          "steps": [
+            {
+              "title": "Name the dong",
+              "body": "A city name is too broad for a crew."
+            },
+            {
+              "title": "Bring the household paper",
+              "body": "The office will not change an occupancy from a verbal claim."
+            },
+            {
+              "title": "Describe the place",
+              "body": "A province name will not dispatch a crew."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "fisheries",
+      "name": "Ministry of Fisheries",
+      "icon": "Fish",
+      "description": "Cabinet ministry for state fisheries, coastal landings and the papers boats and cooperatives are asked to hold.",
+      "services": [
+        {
+          "name": "Cooperative landing record",
+          "description": "Ask how a fisheries cooperative records a landing."
+        },
+        {
+          "name": "Boat-paper question",
+          "description": "Ask which paper a state fishing boat must carry."
+        },
+        {
+          "name": "Processing-plant registration",
+          "description": "Ask whether a fish-processing unit is registered with the ministry."
+        }
+      ],
+      "commonIssues": [
+        "Landing recorded to the wrong county",
+        "Question sent without the boat's station",
+        "Unit known only by a local name"
+      ],
+      "documentTips": [
+        "Name the cooperative and the county.",
+        "Name the station and the boat."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Record a cooperative landing",
+          "steps": [
+            {
+              "title": "Name the cooperative",
+              "body": "A coast name is not a landing record."
+            },
+            {
+              "title": "Name the boat",
+              "body": "A county name can cover more than one boat."
+            },
+            {
+              "title": "Use the formal name",
+              "body": "An unregistered unit should not be treated as approved."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "grain",
+      "name": "Ministry of Grain Administration",
+      "icon": "Wheat",
+      "description": "Cabinet grain administration for public grain distribution and the household entries that sit beside the people's committee list.",
+      "services": [
+        {
+          "name": "Grain-ration entry",
+          "description": "Ask the grain office to check a household's distribution entry."
+        },
+        {
+          "name": "Distribution-point change",
+          "description": "Ask to change the distribution point after a move between counties."
+        },
+        {
+          "name": "Short-supply report",
+          "description": "Report a short delivery at a named distribution point."
+        }
+      ],
+      "commonIssues": [
+        "Entry missing a person who is on the household paper",
+        "Point still set to the old county",
+        "Report has no point and no date"
+      ],
+      "documentTips": [
+        "Bring the household paper.",
+        "File the move with the people's committee first."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Check a grain-distribution entry",
+          "steps": [
+            {
+              "title": "Bring the household paper",
+              "body": "The grain office copies that list."
+            },
+            {
+              "title": "File the move first",
+              "body": "Grain will not guess the new county."
+            },
+            {
+              "title": "Name the point",
+              "body": "A province-wide complaint is not a delivery file."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
